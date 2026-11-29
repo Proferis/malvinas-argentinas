@@ -8,7 +8,7 @@
  */
 window.HISTORIAL = {
   "desde": "2026-09-03",
-  "actualizado": "2026-11-28T17:30:48.259Z",
+  "actualizado": "2026-11-29T17:47:44.324Z",
   "puntos": [
     {
       "fecha": "2026-09-05",
@@ -432,6 +432,11 @@ window.HISTORIAL = {
     },
     {
       "fecha": "2026-11-28",
+      "votosSi": 0,
+      "votosNo": 1
+    },
+    {
+      "fecha": "2026-11-29",
       "votosSi": 0,
       "votosNo": 1
     }
