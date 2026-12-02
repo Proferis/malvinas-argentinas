@@ -1,6 +1,15 @@
 window.NOVEDADES = {
-  "actualizado": "2026-11-19T18:15:01.763Z",
+  "actualizado": "2026-12-02T06:52:49.470Z",
   "items": [
+    {
+      "fecha": "2026-12-01T03:00:00.000Z",
+      "titulo": "Cuestión Malvinas: 50 años de la adopción de la Resolución 31/49 de la Asamblea General de las Naciones Unidas",
+      "resumen": "Hoy, 1° de diciembre, la República Argentina conmemora el quincuagésimo aniversario de la adopción de la Resolución 31/...",
+      "tipo": "Comunicado",
+      "fuente": "Cancillería Argentina",
+      "url": "https://www.cancilleria.gob.ar/es/actualidad/noticias/cuestion-malvinas-50-anos-de-la-adopcion-de-la-resolucion-3149-de-la-asamblea",
+      "origen": "scraper"
+    },
     {
       "fecha": "2026-11-19T03:00:00.000Z",
       "titulo": "Cuestión Malvinas: La provincia de Tucumán entregó a la Cancillería argentina un documento histórico",
